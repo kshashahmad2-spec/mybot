@@ -1,0 +1,14 @@
+module.exports = {
+  OWNER_FALLBACK: '',
+  PREFIX: '.',
+  TIMEZONE: 'Asia/Amman',
+  BOT_NAME: 'Immortal BOT',
+  VERSION: '5.3.0',
+  WELCOME_TITLE: '🌟 نورتنا Immortal 🌟',
+  QUIZ_TIMEOUT_MS: 45000,
+  EVENT_REWARD: 1,
+  IGNORE_HISTORY_SECONDS: 30,
+  SPAM_WINDOW_MS: 3000,
+  SPAM_LIMIT: 5,
+  MASS_MENTION_LIMIT: 10
+};

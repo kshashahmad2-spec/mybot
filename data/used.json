@@ -1,0 +1,62 @@
+{
+  "fun:stories": [
+    "story-14",
+    "story-25"
+  ],
+  "anime:collect": [
+    "anime-10",
+    "anime-24",
+    "anime-25",
+    "anime-5",
+    "anime-59",
+    "anime-8",
+    "anime-38",
+    "anime-31",
+    "anime-30",
+    "anime-3"
+  ],
+  "quiz:all": [
+    "math-s-216",
+    "general-28"
+  ],
+  "anime:image": [
+    "anime-60",
+    "anime-12",
+    "anime-3",
+    "anime-11",
+    "anime-41",
+    "anime-47",
+    "anime-80",
+    "anime-44",
+    "anime-31",
+    "anime-64",
+    "anime-43",
+    "anime-16",
+    "anime-23",
+    "anime-33",
+    "anime-30",
+    "anime-59",
+    "anime-39",
+    "anime-6"
+  ],
+  "anime:split": [
+    "anime-30",
+    "anime-66",
+    "anime-15",
+    "anime-78",
+    "anime-69",
+    "anime-76",
+    "anime-37",
+    "anime-48",
+    "anime-13"
+  ],
+  "geo:flag": [
+    "country-13"
+  ],
+  "quiz:religious": [
+    "religion-11"
+  ],
+  "geo:capital": [
+    "country-72"
+  ]
+}

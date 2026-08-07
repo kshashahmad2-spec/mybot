@@ -1,0 +1,19 @@
+{
+  "name": "immortal-bot-v5",
+  "version": "5.3.0",
+  "description": "Immortal WhatsApp BOT V5.3 READY - fully local UI/anime images + fixed PN/LID elite handling",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js && node --check commands.js && node --check games.js && node --check economy.js && node --check protection.js && node --check media.js && node --check db.js && node --check runtime.js && node --check stats.js && node --check fun.js && node --check content.js && node selftest.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc14",
+    "axios": "^1.19.0",
+    "moment": "^2.30.1",
+    "moment-timezone": "^0.6.3",
+    "pino": "^10.3.1",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
